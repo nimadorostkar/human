@@ -1,5 +1,6 @@
 let callbackFunction = null;
 
+
 function createElement(type, config) {
   const htmlElement = document.createElement(type);
   if (config === undefined) return htmlElement;
